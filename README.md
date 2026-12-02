@@ -12,8 +12,7 @@
 
 Here are some of the projects I'm most proud of:
 
-- [Project 1](link): Brief description of the project.
-- [Project 2](link): Brief description of the project.
+- [Project 1](link): eGrist mental health assessment system.
 
 ### Connect with me
 
